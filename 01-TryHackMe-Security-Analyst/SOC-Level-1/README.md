@@ -3,7 +3,7 @@
 
 **Platform:** TryHackMe  
 **Learning pathway:** Security Analyst  
-**Status:** Not Started
+**Status:** Started
 
 ## Objective
 
