@@ -6,11 +6,11 @@
 **Focus:** SOC Performance & Alert Management  
 **Status:** ✅ Completed
 
-## 🎯 Objective
+##  Objective
 
 Understand how SOC teams measure detection, triage and response performance, and how L1 analysts can recognise operational problems affecting those metrics.
 
-## 📊 Metrics Practised
+##  Metrics Practised
 
 | Metric | Investigation Focus |
 |---|---|
@@ -21,7 +21,7 @@ Understand how SOC teams measure detection, triage and response performance, and
 | AER | L1 escalation frequency |
 | TDR | Threat detection effectiveness |
 
-## 🛠️ Practical Exercise
+##  Practical Exercise
 
 I worked through three simulated SOC performance problems and identified the metric contributing to each issue.
 
@@ -46,7 +46,7 @@ Analysts were processing a very high volume of alerts, with most activity repres
 **Identified issue:** False Positive Rate  
 **Improvement approach:** Tune detection rules and implement false-positive remediation to reduce known noise.
 
-## 🧠 Key Analyst Takeaway
+##  Key Analyst Takeaway
 
 SOC metrics should not simply be viewed as management statistics. They can reveal weaknesses in detection engineering, analyst workflows and incident-response processes.
 
