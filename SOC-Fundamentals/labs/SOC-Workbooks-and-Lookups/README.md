@@ -44,7 +44,9 @@ SOC Workbooks:
 
 I learnt how structured SOC workbooks help L1 analysts follow a consistent investigation process.
 My simplified workflow from this lab is:
+
 Alert → Enrichment → Investigation → Evidence → Verdict → Escalation
+
 The goal is to gather sufficient evidence before deciding whether an alert should be closed or escalated for further investigation.
 
 Analyst Mindset:
