@@ -6,10 +6,11 @@
 **Status:** In progress
 
 
+
 Objective
 Develop a better understanding of how SOC analysts enrich security alerts using organisational context before deciding whether activity is legitimate or suspicious.
 This lab focuses on using identity inventories, asset inventories, network diagrams, threat intelligence and SOC workbooks during L1 alert triage.
-  Skills Practised
+🛠️ Skills Practised
 
 - Alert enrichment and triage
 - Identity and user lookups
@@ -18,7 +19,7 @@ This lab focuses on using identity inventories, asset inventories, network diagr
 - True Positive (TP) vs False Positive (FP) classification
 - SOC workbooks/playbooks
 - Evidence-based investigation
-    Practical Learning
+🔎 Practical Learning
 Identity & Asset Enrichment
 I investigated how user and asset information can provide important context around an alert.
 For example, before treating access to sensitive financial data as suspicious, I considered:
@@ -39,7 +40,7 @@ I learnt how structured SOC workbooks help L1 analysts follow a consistent inves
 My simplified workflow from this lab is:
 Alert → Enrichment → Investigation → Evidence → Verdict → Escalation
 The goal is to gather sufficient evidence before deciding whether an alert should be closed or escalated for further investigation.
-   Analyst Mindset
+🧠 Analyst Mindset
 This lab reinforced several questions I should ask during future investigations:
 User
 
@@ -58,7 +59,13 @@ Evidence
 - What events support my hypothesis?
 - Is there contradictory evidence?
 - Do I have enough evidence to make a verdict?
-   Key Takeaways
+💡 Key Takeaways
+
+1. Context matters: Raw alerts rarely tell the complete story.
+2. Enrich before judging: User, host, network and threat intelligence context can change the meaning of an alert.
+3. Correlate events: Multiple events can reveal an attack sequence when viewed together.
+4. Follow a process: Workbooks help make investigations consistent and repeatable.
+5. Support conclusions with evidence: A verdict should be explainable from the evidence collected.
 
 1. Context matters: Raw alerts rarely tell the complete story.
 2. Enrich before judging: User, host, network and threat intelligence context can change the meaning of an alert.
