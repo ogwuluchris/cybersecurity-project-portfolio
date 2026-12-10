@@ -3,80 +3,83 @@
 
 Welcome to my cybersecurity portfolio.
 
-I am an Industrial Engineer with a background in mechanical engineering, sustainable industrial engineering, project management and industrial EPC operations.
 
-I hold the CompTIA Security+ certification and am developing practical cybersecurity capabilities through structured learning, hands-on labs and documented investigations.
+About Me
+I am an Industrial Engineer and CompTIA Security+ certified cybersecurity practitioner building practical capabilities across security operations, incident investigation, network defence, cloud security and security engineering.
+My professional background spans mechanical engineering, sustainable industrial engineering, project management and industrial EPC environments.
+I am developing cybersecurity as a long-term professional specialisation, with an initial emphasis on Security Operations and defensive security before progressing into advanced investigation, security engineering, cloud security and emerging areas such as AI security.
+My longer-term objective is to combine cybersecurity expertise with my industrial and engineering background, particularly within industrial, OT/ICS and critical infrastructure environments.
 
-## Current Cybersecurity Focus
 
-I am currently developing practical capability in:
-- SOC alert triage and investigation
-- SIEM analysis and event correlation
-- Threat indicator enrichment
+🛡️ Cybersecurity Development Roadmap
+My development follows a progressive path from security operations fundamentals towards advanced defensive security and security engineering.
+Phase 1 | Security Operations
+Current focus
+Building the practical foundation required to investigate, classify and respond to security alerts.
+Development areas include:
+
+- SOC operations
+- Alert triage
+- SIEM investigation
+- IOC enrichment
 - Network and firewall analysis
-- Incident documentation and escalation
+- Incident classification
+- Incident reporting
+- Escalation procedures
 - Windows and Linux security fundamentals
-As my technical capabilities develop, I intend to increasingly apply them to OT/ICS and industrial cybersecurity scenarios.
+Current stage: SOC Level 1
 
 
-## Technical Learning
+Phase 2 | Advanced Security Analysis
+Planned progression into deeper investigation and response capabilities:
 
-| Area | Tools / Technologies |
-|---|---|
-| Cybersecurity training | TryHackMe |
-| Operating systems | Windows, Linux |
-| Network analysis | Wireshark |
-| Security monitoring | SIEM concepts and tools |
-| Industrial cybersecurity | SCADA, PLC, OT/ICS concepts |
-| Frameworks | MITRE ATT&CK, NIST CSF, IEC 62443 |
+- SOC Level 2
+- Advanced endpoint investigation
+- Windows incident response
+- Digital forensics
+- Advanced event correlation
+- Threat hunting
+- Detection engineering
+- Advanced incident investigation
+This stage will progressively move my portfolio from individual alert triage towards more complex security investigations.
 
-*This list will be updated as I gain practical experience with each technology.*
 
-## Portfolio Projects
+Phase 3 | Cloud & Security Engineering
+Planned development beyond traditional SOC operations into:
 
-### 1. SOC Alert Investigation
-Practical exercises involving alert triage, suspicious login investigations, evidence gathering and incident reporting.
+- Security engineering
+- Cloud defence
+- Azure security
+- AWS security
+- DevSecOps
+- Security architecture principles
+- Detection and preventative control engineering
+Projects will be added to this portfolio as practical evidence is developed.
 
-**Status:** In progress
 
-### 2. Network Security
-Learning and documenting network protocols, packet analysis and suspicious network activity.
+Phase 4 | AI Security
+Longer-term development includes:
 
-**Status:** Planned
+- AI security fundamentals
+- Security considerations for AI systems
+- Agentic AI security
+These areas represent future development rather than current claimed proficiency.
 
-### 3. Windows Security Investigation
-Exploring Windows security logs, authentication events, processes and endpoint activity.
 
-**Status:** Planned
+Phase 5 | Industrial & OT Cybersecurity
+My longer-term specialisation is intended to connect cybersecurity with my existing industrial engineering background.
+Areas of development will include:
 
-### 4. Industrial Cybersecurity (OT/ICS)
-Applying cybersecurity principles to industrial environments, including refinery networks, PLCs, SCADA and industrial risk management.
-
-**Status:** Planned
-
-### 5. Cybersecurity Risk & Incident Response
-Developing practical risk assessments, incident response procedures and industrial security recommendations.
-
-**Status:** Planned
-
-## Professional Background
-
-My engineering and industrial experience includes:
-
-- Industrial EPC and project environments
-- Project planning and controls
-- Primavera P6
-- Progress monitoring and reporting
-- Procurement and vendor coordination
-- Industrial operations and project risk awareness
-
-I aim to combine this experience with practical cybersecurity skills, particularly in industrial and critical infrastructure environments.
-
-## Learning Approach
-
-This portfolio documents my personal learning journey, simulated lab exercises and independently developed projects.
-
-All investigations are conducted in authorised training environments or controlled labs. Portfolio entries distinguish simulated exercises from professional work experience.
+- OT/ICS cybersecurity
+- Industrial network security
+- SCADA security
+- PLC security concepts
+- IT/OT convergence
+- Industrial incident response
+- Critical infrastructure security
+- Cyber risk in industrial environments
+- IEC 62443
+This direction allows me to build upon existing experience in engineering, projects and industrial environments while developing deeper cybersecurity expertise.
 
 ## Contact
 
