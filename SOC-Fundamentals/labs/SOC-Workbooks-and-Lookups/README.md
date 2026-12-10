@@ -48,6 +48,7 @@ Alert → Enrichment → Investigation → Evidence → Verdict → Escalation
 The goal is to gather sufficient evidence before deciding whether an alert should be closed or escalated for further investigation.
 
 Analyst Mindset:
+
 This lab reinforced several questions I should ask during future investigations:
 User
 
