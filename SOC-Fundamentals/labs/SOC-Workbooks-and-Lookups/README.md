@@ -32,16 +32,16 @@ For example, before treating access to sensitive financial data as suspicious, I
 - What system was accessed?
 - What is the server used for?
 - Does the user's role justify the activity?
-- 
-Key takeaway:
 
-An event that initially appears suspicious may be legitimate once business and asset context is considered.
-Network Investigation
+
 I analysed a scenario involving:
 External IP → VPN Access → Internal IP → Network Scanning
+
 Using the provided network information helped connect separate events into an investigation timeline and identify suspicious behaviour following VPN access.
 This exercise reinforced the importance of correlating multiple events instead of analysing each alert in isolation.
-SOC Workbooks
+
+SOC Workbooks:
+
 I learnt how structured SOC workbooks help L1 analysts follow a consistent investigation process.
 My simplified workflow from this lab is:
 Alert → Enrichment → Investigation → Evidence → Verdict → Escalation
