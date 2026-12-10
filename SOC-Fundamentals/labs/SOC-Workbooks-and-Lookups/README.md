@@ -67,7 +67,7 @@ Evidence
 - What events support my hypothesis?
 - Is there contradictory evidence?
 - Do I have enough evidence to make a verdict?
-- 
+
 Key Takeaways:
 
 1. Context matters: Raw alerts rarely tell the complete story.
