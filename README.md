@@ -11,8 +11,10 @@ I am developing cybersecurity as a long-term professional specialisation, with a
 My longer-term objective is to combine cybersecurity expertise with my industrial and engineering background, particularly within industrial, OT/ICS and critical infrastructure environments.
 
 
-🛡️ Cybersecurity Development Roadmap
+Cybersecurity Development Roadmap:
+
 My development follows a progressive path from security operations fundamentals towards advanced defensive security and security engineering.
+
 Phase 1 | Security Operations
 Current focus
 Building the practical foundation required to investigate, classify and respond to security alerts.
@@ -31,6 +33,7 @@ Current stage: SOC Level 1
 
 
 Phase 2 | Advanced Security Analysis
+
 Planned progression into deeper investigation and response capabilities:
 
 - SOC Level 2
@@ -45,6 +48,7 @@ This stage will progressively move my portfolio from individual alert triage tow
 
 
 Phase 3 | Cloud & Security Engineering
+
 Planned development beyond traditional SOC operations into:
 
 - Security engineering
@@ -58,6 +62,7 @@ Projects will be added to this portfolio as practical evidence is developed.
 
 
 Phase 4 | AI Security
+
 Longer-term development includes:
 
 - AI security fundamentals
@@ -67,6 +72,7 @@ These areas represent future development rather than current claimed proficiency
 
 
 Phase 5 | Industrial & OT Cybersecurity
+
 My longer-term specialisation is intended to connect cybersecurity with my existing industrial engineering background.
 Areas of development will include:
 
