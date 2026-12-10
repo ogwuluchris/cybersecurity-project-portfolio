@@ -7,16 +7,17 @@ I am an Industrial Engineer with a background in mechanical engineering, sustain
 
 I hold the CompTIA Security+ certification and am developing practical cybersecurity capabilities through structured learning, hands-on labs and documented investigations.
 
-## Career Direction
+## Current Cybersecurity Focus
 
-My learning and project development focus on:
+I am currently developing practical capability in:
+- SOC alert triage and investigation
+- SIEM analysis and event correlation
+- Threat indicator enrichment
+- Network and firewall analysis
+- Incident documentation and escalation
+- Windows and Linux security fundamentals
+As my technical capabilities develop, I intend to increasingly apply them to OT/ICS and industrial cybersecurity scenarios.
 
-- Security Operations Centre (SOC)
-- Security alert triage and incident response
-- Network security and traffic analysis
-- Windows and Linux security
-- Industrial cybersecurity (OT/ICS)
-- Cybersecurity risk management
 
 ## Technical Learning
 
