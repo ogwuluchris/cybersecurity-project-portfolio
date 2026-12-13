@@ -110,9 +110,3 @@ A structured investigation workflow can be represented as:
 The lab reinforced the importance of examining the underlying evidence before determining whether a security alert represents genuine suspicious activity.
 
 ---
-
-## Evidence
-
-Supporting screenshots from the lab are stored in the `Evidence/` directory.
-
-> **Note:** Challenge flags and complete answer keys are intentionally excluded. This repository focuses on investigation methodology, evidence analysis, and the practical SOC skills developed during the lab.
